@@ -1,19 +1,22 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 20 roles at 15 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-12.
+Open roles in Philadelphia: 25 roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-13.
 
-All 20 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 25 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (3) · Operations (3) · Finance (1) · HR & Recruiting (1) · Legal & Compliance (1) · Other (9)
+**By role:** Software Engineering (4) · Marketing (1) · Sales (4) · Operations (3) · Finance (2) · HR & Recruiting (1) · Legal & Compliance (1) · Other (9)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (1)
+## Software Engineering (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Capital One](https://warmada.com/companies/capital-one?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Full-stack Engineer 4 | Philadelphia, PA | Dec 12 | [Apply](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Philadelphia-PA/Full-stack-Engineer-4_R1001922-1) · [Find the hiring manager](https://warmada.com/job/capital-one-full-stack-engineer-4-e6ab5928-080b-42ec-8a0a-ed29c494b523?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Technology Delivery Manager, Software Engineering | Philadelphia | Dec 11 | [Apply](https://jobs.ashbyhq.com/pariveda/b26cc9d3-0e28-4449-b466-446373650b7e) · [Find the hiring manager](https://warmada.com/job/pariveda-technology-delivery-manager-software-engineering-30bae3fe-41ab-4081-95aa-572dd64e0e16?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Software Engineering Manager, Technology Consulting | Philadelphia | Dec 11 | [Apply](https://jobs.ashbyhq.com/pariveda/9db1a141-f1d1-48da-8da5-0e503ee82cea) · [Find the hiring manager](https://warmada.com/job/pariveda-software-engineering-manager-technology-consulting-dcf09c8f-61c4-4719-aff5-46ce187848f7?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | Partnerize | Site Reliability Engineer (Remote - US, Eastern Time) | Remote - Philadelphia, PA | Dec 7 | [Apply](https://partnerize.com/company/jobs/?gh_jid=8226561003) · [Find the hiring manager](https://warmada.com/job/partnerize-site-reliability-engineer-remote-us-eastern-time-b5d1ebe4-db4f-4132-abf9-c35553da3144?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Marketing (1)
@@ -22,12 +25,13 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Inizio Evoke](https://warmada.com/companies/inizio-evoke?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Vice President, Social Media | Philadelphia, Pennsylvania | Dec 9 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8469256?gh_jid=8469256) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-vice-president-social-media-513d0842-bc4f-47e2-a41f-94f4ac3e6e7e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Sales (3)
+## Sales (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Esri](https://warmada.com/companies/esri?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Account Manager - Construction | Philadelphia, PA | Dec 12 | [Apply](https://www.esri.com/careers/5321072007?gh_jid=5321072007) · [Find the hiring manager](https://warmada.com/job/esri-account-manager-construction-38884ec0-855e-4e68-81cf-cbc86d409bcb?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [ClickHouse](https://warmada.com/companies/clickhouse?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Enterprise Account Executive - Philadelphia | Philadelphia | Dec 10 | [Apply](https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5) · [Find the hiring manager](https://warmada.com/job/clickhouse-enterprise-account-executive-philadelphia-922a5348-4d92-4784-9fd7-67c3ce1c8cc1?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [Databricks](https://warmada.com/companies/databricks?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Solutions Architect - Public Sector (SLED) | Austin, Texas; Philadelphia, Pennsylvania | Dec 8 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) · [Find the hiring manager](https://warmada.com/job/databricks-solutions-architect-public-sector-sled-c946d14a-00f0-4f1c-949f-0a11aa217eb9?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [Databricks](https://warmada.com/companies/databricks?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Solutions Architect - Public Sector (SLED) | Austin, Texas; Maryland; Philadelphia, Pennsylvania; Virginia; Washington, D.C. | Dec 8 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) · [Find the hiring manager](https://warmada.com/job/databricks-solutions-architect-public-sector-sled-c946d14a-00f0-4f1c-949f-0a11aa217eb9?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Lyra Health](https://warmada.com/companies/lyra-health?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Health Systems Business Development Manager (Philadelphia, PA) | Philadelphia, Pennsylvania | Dec 8 | [Apply](https://jobs.lever.co/lyrahealth/d505c64e-6f23-4e6e-be72-bd4962e6ece3) · [Find the hiring manager](https://warmada.com/job/lyra-health-health-systems-business-development-manager-philadelphia-pa-884b748e-1d73-4c64-a81c-3e49c20b2008?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Operations (3)
@@ -38,11 +42,12 @@ A bad listing? Email hello@warmada.com with the link.
 | [Gopuff](https://warmada.com/companies/gopuff?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Operations Associate, Starbucks Barista, Philadelphia, \#670 | Philadelphia, PA | Dec 2 | [Apply](https://jobs.lever.co/gopuff/281d8782-f454-46c8-875e-8884f2a3baa6) · [Find the hiring manager](https://warmada.com/job/gopuff-operations-associate-starbucks-barista-philadelphia-670-a29b1c9d-108d-42fa-8d2a-63ba025c5751?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [AirGarage](https://warmada.com/companies/airgarage?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Field Operations Specialist (Philadelphia) | Philadelphia, PA | Dec 1 | [Apply](https://jobs.ashbyhq.com/airgarage/5a39bbe4-5076-4fe3-a03f-466410c4f65c) · [Find the hiring manager](https://warmada.com/job/airgarage-field-operations-specialist-philadelphia-c20dee8d-1e07-464c-be78-fa5961a1d93e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Finance (1)
+## Finance (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [HealthVerity](https://warmada.com/companies/healthverity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Senior Accountant | Philadelphia, PA | Dec 9 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5506801008) · [Find the hiring manager](https://warmada.com/job/healthverity-senior-accountant-58db334d-2cda-4747-b90d-6e4559382507?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [MongoDB](https://warmada.com/companies/mongodb?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Manager, Treasury | Atlanta; Austin; Charlotte; Chicago; Denver; Philadelphia; United States | Dec 8 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8447621) · [Find the hiring manager](https://warmada.com/job/mongodb-manager-treasury-044ef05a-2e05-47f7-810f-f10e77275266?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## HR & Recruiting (1)
 
