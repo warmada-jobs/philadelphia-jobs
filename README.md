@@ -1,10 +1,10 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 22 roles at 14 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-16.
+Open roles in Philadelphia: 24 roles at 16 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-16.
 
-All 22 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 24 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (3) · Marketing (1) · Sales (5) · Operations (1) · Finance (2) · HR & Recruiting (1) · Other (9)
+**By role:** Software Engineering (3) · Marketing (1) · Sales (6) · Operations (1) · Finance (2) · HR & Recruiting (1) · Other (10)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -24,10 +24,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Inizio Evoke](https://warmada.com/companies/inizio-evoke?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Vice President, Social Media | Philadelphia, Pennsylvania | Dec 9 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8469256?gh_jid=8469256) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-vice-president-social-media-513d0842-bc4f-47e2-a41f-94f4ac3e6e7e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Sales (5)
+## Sales (6)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Customer Growth Sales Account Executive - Philadelphia, PA | Philadelphia, PA | Dec 15 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8486759) · [Find the hiring manager](https://warmada.com/job/toast-customer-growth-sales-account-executive-philadelphia-pa-8a6b373f-68db-480c-93d7-f0776b8b6ee2?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Clinical Partnerships Manager - Philadelphia, PA | Philadelphia, PA | Dec 14 | [Apply](https://jobs.ashbyhq.com/nabihealth/fb37e27a-d28b-4fc1-a61d-2165ec1a96b7) · [Find the hiring manager](https://warmada.com/job/nabi-clinical-partnerships-manager-philadelphia-pa-25c7cdb1-4b53-4891-bfa3-de5ab235bd16?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Esri](https://warmada.com/companies/esri?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Account Manager - Construction | Philadelphia, PA | Dec 12 | [Apply](https://www.esri.com/careers/5321072007?gh_jid=5321072007) · [Find the hiring manager](https://warmada.com/job/esri-account-manager-construction-38884ec0-855e-4e68-81cf-cbc86d409bcb?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [ClickHouse](https://warmada.com/companies/clickhouse?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Enterprise Account Executive - Philadelphia | Philadelphia | Dec 10 | [Apply](https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5) · [Find the hiring manager](https://warmada.com/job/clickhouse-enterprise-account-executive-philadelphia-922a5348-4d92-4784-9fd7-67c3ce1c8cc1?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
@@ -53,7 +54,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Technical Corporate Recruiter | Philadelphia | Dec 10 | [Apply](https://jobs.ashbyhq.com/pariveda/6f534e0a-6f05-45a9-8500-6a93557d3312) · [Find the hiring manager](https://warmada.com/job/pariveda-technical-corporate-recruiter-bfca5788-1712-44ff-a86d-16c719a2d628?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Other (9)
+## Other (10)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -64,5 +65,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Blank Street](https://warmada.com/companies/blank-street?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Barista \| Philadelphia | Philadelphia, PA | Dec 9 | [Apply](https://job-boards.greenhouse.io/blankstreet/jobs/8229727003) · [Find the hiring manager](https://warmada.com/job/blank-street-barista-philadelphia-c8580f48-f0bd-45c6-9245-88442b7d1640?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Blank Street](https://warmada.com/companies/blank-street?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Shift Lead \| Philadelphia | Philadelphia, PA | Dec 9 | [Apply](https://job-boards.greenhouse.io/blankstreet/jobs/8229725003) · [Find the hiring manager](https://warmada.com/job/blank-street-shift-lead-philadelphia-f24486c2-5366-42ff-b51a-95de3c37702e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Google TV Experience Manager | Philadelphia, PA | Dec 8 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Philadelphia-PA/Google-TV-Experience-Manager_REQ_117958) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-google-tv-experience-manager-617ae552-386f-47a7-9cd7-b5ea94f63f7a?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [Renuity](https://warmada.com/companies/renuity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Field Manager - Philadelphia, PA | Philadelphia, PA | Dec 7 | [Apply](https://jobs.ashbyhq.com/renuity/3f3ebc82-3f4d-49c3-adea-9063ae864dc3) · [Find the hiring manager](https://warmada.com/job/renuity-field-manager-philadelphia-pa-b5c68d26-74b2-4152-b80c-2ce3911682dc?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Area Health Information Specialist I - 8812 | Philadelphia, Pennsylvania | Dec 7 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5477173008) · [Find the hiring manager](https://warmada.com/job/datavant-area-health-information-specialist-i-8812-2056513a-461e-43bc-a4c2-98fcc3cb2df5?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [HealthVerity](https://warmada.com/companies/healthverity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Security Analyst | Philadelphia, PA | Dec 6 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5503474008) · [Find the hiring manager](https://warmada.com/job/healthverity-security-analyst-3b20ec12-f253-4cd6-b42d-f7edb43a2e19?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
