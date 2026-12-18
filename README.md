@@ -1,12 +1,12 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 28 roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-17.
+Open roles in Philadelphia: 31 roles at 21 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-18.
 
-All 28 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 31 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (3) · Marketing (2) · Sales (7) · Customer Success (1) · Operations (1) · Finance (2) · HR & Recruiting (1) · Other (11)
+**By role:** Software Engineering (3) · Marketing (2) · Sales (7) · Customer Success (1) · Operations (2) · Finance (3) · HR & Recruiting (1) · Other (12)
 
-**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
+**How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, Eightfold, Recruitee, Gem, Breezy, Teamtailor, BambooHR, Rippling and SmartRecruiters every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
@@ -43,16 +43,18 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | LearnUpon | Customer Success Manager, Enterprise | Philadelphia | Dec 14 | [Apply](https://job-boards.greenhouse.io/learnupon/jobs/8985686002) · [Find the hiring manager](https://warmada.com/job/learnupon-customer-success-manager-enterprise-8cf1a8ed-e19b-4167-8f5e-1f149fe89a41?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Operations (1)
+## Operations (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [HealthVerity](https://warmada.com/companies/healthverity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Lead, AI Operations | Philadelphia, PA | Dec 17 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5513737008) · [Find the hiring manager](https://warmada.com/job/healthverity-lead-ai-operations-32e60cbe-e523-4877-8a6a-ba39ac316929?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [HealthVerity](https://warmada.com/companies/healthverity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | VP, Data Operations | Philadelphia, PA | Dec 11 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5508523008) · [Find the hiring manager](https://warmada.com/job/healthverity-vp-data-operations-33e62dfc-89e5-44f3-b1d1-00e1b437cb7a?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Finance (2)
+## Finance (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Inizio Evoke](https://warmada.com/companies/inizio-evoke?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Financial Planning and Analysis Manager | Boston, Massachusetts; Chicago, Illinois; New York, New York; Philadelphia, Pennsylvania | Dec 14 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8485022?gh_jid=8485022) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-financial-planning-and-analysis-manager-4616e4df-a7e8-4e1d-a617-d41b8979a6dd?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [HealthVerity](https://warmada.com/companies/healthverity?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Senior Accountant | Philadelphia, PA | Dec 9 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5506801008) · [Find the hiring manager](https://warmada.com/job/healthverity-senior-accountant-58db334d-2cda-4747-b90d-6e4559382507?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [MongoDB](https://warmada.com/companies/mongodb?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Manager, Treasury | Atlanta; Austin; Charlotte; Chicago; Denver; Philadelphia; United States | Dec 8 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8447621) · [Find the hiring manager](https://warmada.com/job/mongodb-manager-treasury-044ef05a-2e05-47f7-810f-f10e77275266?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
@@ -62,10 +64,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Technical Corporate Recruiter | Philadelphia | Dec 10 | [Apply](https://jobs.ashbyhq.com/pariveda/6f534e0a-6f05-45a9-8500-6a93557d3312) · [Find the hiring manager](https://warmada.com/job/pariveda-technical-corporate-recruiter-bfca5788-1712-44ff-a86d-16c719a2d628?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Other (11)
+## Other (12)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | MES Consultant \| Siemens Opcenter Execution Pharma | Philadelphia, 2001 Market St, Corp | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/MES-Consultant---Siemens-Opcenter-Execution-Pharma_R00381827) · [Find the hiring manager](https://warmada.com/job/accenture-mes-consultant-siemens-opcenter-execution-pharma-e0a9843d-3675-4de3-84e0-ab2c18794d8f?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Clinical Oncology Specialist | Philadelphia, PA | Dec 16 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6294390004) · [Find the hiring manager](https://warmada.com/job/natera-clinical-oncology-specialist-0b1eecfe-42a5-4a52-a364-81055f867ee0?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Gopuff](https://warmada.com/companies/gopuff?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Beer Store Manager, Philadelphia, \#670, Pitt Beer LLC | Philadelphia, PA | Dec 15 | [Apply](https://jobs.lever.co/gopuff/e5e67c01-6076-4306-a96b-9dfc8691fb1c) · [Find the hiring manager](https://warmada.com/job/gopuff-beer-store-manager-philadelphia-670-pitt-beer-llc-174918d4-38ee-4857-8d92-bce62aa3516c?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Territory Manager - Philadelphia, PA | Philadelphia, PA | Dec 14 | [Apply](https://jobs.ashbyhq.com/nabihealth/accabbbb-c95f-4c9a-9887-cc0bef1cf4b8) · [Find the hiring manager](https://warmada.com/job/nabi-territory-manager-philadelphia-pa-c8c87c01-07a5-44c9-bac8-bcf629dd1185?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
