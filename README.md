@@ -1,10 +1,10 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 41 roles at 24 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-24.
+Open roles in Philadelphia: 39 roles at 24 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-25.
 
-All 41 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 39 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (3) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (4) · Finance (1) · HR & Recruiting (1) · Consulting (1) · Other (14)
+**By role:** Software Engineering (3) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -31,6 +31,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Clinical Partnerships Manager - Philadelphia, PA | Philadelphia, PA | Dec 23 | [Apply](https://jobs.ashbyhq.com/nabihealth/fb37e27a-d28b-4fc1-a61d-2165ec1a96b7) · [Find the hiring manager](https://warmada.com/job/nabi-clinical-partnerships-manager-philadelphia-pa-25c7cdb1-4b53-4891-bfa3-de5ab235bd16?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Esri](https://warmada.com/companies/esri?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | GIS Solution Engineer - Local Government (Northeast) | Philadelphia, PA | Dec 22 | [Apply](https://www.esri.com/careers/5319160007?gh_jid=5319160007) · [Find the hiring manager](https://warmada.com/job/esri-gis-solution-engineer-local-government-northeast-fb1a9eec-5a80-482c-a36f-dfde215a46a3?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Esri](https://warmada.com/companies/esri?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Solution Engineer Team Lead - State and Local Government (Northeast) | Philadelphia, PA | Dec 22 | [Apply](https://www.esri.com/careers/5319271007?gh_jid=5319271007) · [Find the hiring manager](https://warmada.com/job/esri-solution-engineer-team-lead-state-and-local-government-northeast-0811d951-f70c-4e12-83a9-9730b2723569?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| [Rubrik](https://warmada.com/companies/rubrik?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Channel Sales Manager - NJ/PA | Remote - New Jersey / Philadelphia, PA | Dec 22 | [Apply](https://www.rubrik.com/company/careers/departments/job.8382781?gh_jid=8382781) · [Find the hiring manager](https://warmada.com/job/rubrik-channel-sales-manager-nj-pa-44cd0f31-5ff9-412c-a30b-e4de9c956a39?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Plasmidsaurus](https://warmada.com/companies/plasmidsaurus?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Commercial Account Manager \| East | Boston, MA, United States; Philadelphia, Pennsylvania, USA; New Jersey, USA; New York, New York, USA | Dec 22 | [Apply](https://jobs.ashbyhq.com/plasmidsaurus/440f9ac1-e0a7-4c93-a6fb-7cc556e69821) · [Find the hiring manager](https://warmada.com/job/plasmidsaurus-commercial-account-manager-east-262cf950-a34e-4602-9d40-dff66350e474?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | Upguard | Regional Sales Manager | Austin, Texas, United States; Columbia, Maryland; Miami, Florida, United States; Houston, Texas, United States; Washington D.C., District of Columbia, United States; Seattle, Washington State, United States; Chicago, Illinois, United States; Philadelphia, Pennsylvania, United States; Baltimore, Maryland, United States; Boston, Massachusetts, United States | Dec 21 | [Apply](https://jobs.ashbyhq.com/upguard/3bb5ca65-9140-482c-bd49-b9d75ba68b0a) · [Find the hiring manager](https://warmada.com/job/upguard-regional-sales-manager-9707feb1-22fd-4dda-b0a8-403f811c33de?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [A Place for Mom](https://warmada.com/companies/a-place-for-mom?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Strategic Account Executive, Home Care | New York, NY; Philadelphia, PA; Pittsburgh, PA; St. Louis, MO; Denver, CO; Chicago, IL; Tampa, FL; Atlanta, GA; Nashville, TN; Dallas, TX; Austin, TX | Dec 18 | [Apply](https://jobs.ashbyhq.com/a-place-for-mom/794309dd-c703-432e-8464-61b04b9d9174) · [Find the hiring manager](https://warmada.com/job/a-place-for-mom-strategic-account-executive-home-care-025fed74-1e82-40f7-97d0-25d6b8edaa6e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
@@ -42,7 +43,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Writer](https://warmada.com/companies/writer?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Strategic account executive (East) | New York City, NY; Atlanta, GA; Jersey City, NJ; Stamford, CT; Boston, MA; Philadelphia, PA; Hartford, CT; New Haven, CT; Newark, NJ | Dec 16 | [Apply](https://jobs.ashbyhq.com/WRITER/caf31182-a6d2-42f3-a371-252364dfc92a) · [Find the hiring manager](https://warmada.com/job/writer-strategic-account-executive-east-fe998cd3-64ce-4167-91ca-d9b5a1c68d51?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | Checkly | Senior Sales Engineer (DevTools &amp; AI Reliability, remote, US East Coast) | Eastern Time zone; Boston, United States; Atlanta; Philadelphia; New York, NY, US | Dec 16 | [Apply](https://jobs.ashbyhq.com/checkly/f44267d7-ffd4-43c6-9603-dc052a19ab66) · [Find the hiring manager](https://warmada.com/job/checkly-senior-sales-engineer-devtools-and-ai-reliability-remote-us-east-coast-efbde82c-eb97-4eeb-953f-b1952606d100?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Toast](https://warmada.com/companies/toast?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Customer Growth Sales Account Executive - Philadelphia, PA | Philadelphia, PA | Dec 15 | [Apply](https://careers.toasttab.com/jobs?gh_jid=8486759) · [Find the hiring manager](https://warmada.com/job/toast-customer-growth-sales-account-executive-philadelphia-pa-8a6b373f-68db-480c-93d7-f0776b8b6ee2?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [ClickHouse](https://warmada.com/companies/clickhouse?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Enterprise Account Executive - Philadelphia | Philadelphia | Dec 10 | [Apply](https://jobs.ashbyhq.com/clickhouse/fe7a2a60-f8cf-4b46-8c15-1b29364eadf5) · [Find the hiring manager](https://warmada.com/job/clickhouse-enterprise-account-executive-philadelphia-922a5348-4d92-4784-9fd7-67c3ce1c8cc1?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Customer Success (1)
 
@@ -50,26 +50,19 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | LearnUpon | Customer Success Manager, Enterprise | Philadelphia | Dec 14 | [Apply](https://job-boards.greenhouse.io/learnupon/jobs/8985686002) · [Find the hiring manager](https://warmada.com/job/learnupon-customer-success-manager-enterprise-8cf1a8ed-e19b-4167-8f5e-1f149fe89a41?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Operations (4)
+## Operations (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Inizio Evoke | Regulatory Operations Coordinator | Chicago, Illinois; Philadelphia, Pennsylvania | Dec 18 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8474196?gh_jid=8474196) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-regulatory-operations-coordinator-b37a3f99-819a-4cea-867c-21c90fc6a825?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Poshmark](https://warmada.com/companies/poshmark?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Consignment Outbound Operations | Philadelphia, Pennsylvania, United States | Dec 17 | [Apply](https://jobs.ashbyhq.com/poshmark/d0574155-57c1-4d64-8ee3-12ced46cdec3) · [Find the hiring manager](https://warmada.com/job/poshmark-consignment-outbound-operations-886feec8-c82e-4936-895a-edfcf4fd6185?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | HealthVerity | Lead, AI Operations | Philadelphia, Pennsylvania, United States | Dec 17 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5513737008) · [Find the hiring manager](https://warmada.com/job/healthverity-lead-ai-operations-32e60cbe-e523-4877-8a6a-ba39ac316929?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| HealthVerity | VP, Data Operations | Philadelphia, PA | Dec 11 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5508523008) · [Find the hiring manager](https://warmada.com/job/healthverity-vp-data-operations-33e62dfc-89e5-44f3-b1d1-00e1b437cb7a?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Finance (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Inizio Evoke | Financial Planning and Analysis Manager | Boston, Massachusetts; Chicago, Illinois; New York, New York; Philadelphia, Pennsylvania | Dec 14 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8485022?gh_jid=8485022) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-financial-planning-and-analysis-manager-4616e4df-a7e8-4e1d-a617-d41b8979a6dd?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-
-## HR & Recruiting (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Technical Corporate Recruiter | Philadelphia, Pennsylvania, United States | Dec 10 | [Apply](https://jobs.ashbyhq.com/pariveda/6f534e0a-6f05-45a9-8500-6a93557d3312) · [Find the hiring manager](https://warmada.com/job/pariveda-technical-corporate-recruiter-bfca5788-1712-44ff-a86d-16c719a2d628?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Consulting (1)
 
