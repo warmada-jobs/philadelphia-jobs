@@ -1,22 +1,20 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 39 roles at 24 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-25.
+Open roles in Philadelphia: 36 roles at 23 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-26.
 
-All 39 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 36 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (3) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (14)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (13)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (3)
+## Software Engineering (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [DoorDash](https://warmada.com/companies/doordash?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Corporate Infrastructure Engineer lll | Austin, TX; Baltimore, MD; Chicago, IL; Denver, CO; Hartford, CT; New Haven, CT; Philadelphia, PA; Miami, FL; Atlanta, GA; Tempe, AZ | Dec 16 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8494049) · [Find the hiring manager](https://warmada.com/job/doordash-corporate-infrastructure-engineer-lll-86911d88-5602-4726-b1c4-891879ce4b1f?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Technology Delivery Manager, Software Engineering | Philadelphia, Pennsylvania, United States | Dec 11 | [Apply](https://jobs.ashbyhq.com/pariveda/b26cc9d3-0e28-4449-b466-446373650b7e) · [Find the hiring manager](https://warmada.com/job/pariveda-technology-delivery-manager-software-engineering-30bae3fe-41ab-4081-95aa-572dd64e0e16?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [Pariveda](https://warmada.com/companies/pariveda?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Software Engineering Manager, Technology Consulting | Philadelphia, Pennsylvania, United States | Dec 11 | [Apply](https://jobs.ashbyhq.com/pariveda/9db1a141-f1d1-48da-8da5-0e503ee82cea) · [Find the hiring manager](https://warmada.com/job/pariveda-software-engineering-manager-technology-consulting-dcf09c8f-61c4-4719-aff5-46ce187848f7?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Marketing (1)
 
@@ -70,7 +68,7 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | MES Consultant \| Siemens Opcenter Execution Pharma | Philadelphia, 2001 Market St, Corp | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/MES-Consultant---Siemens-Opcenter-Execution-Pharma_R00381827) · [Find the hiring manager](https://warmada.com/job/accenture-mes-consultant-siemens-opcenter-execution-pharma-e0a9843d-3675-4de3-84e0-ab2c18794d8f?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Other (14)
+## Other (13)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -87,4 +85,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Relationship Banker I/Levick/Bilingual Spanish preferred | Philadelphia, Pennsylvania | Dec 22 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Philadelphia-Pennsylvania/Relationship-Banker-I-Levick-Bilingual-Spanish-preferred_R_1520453) · [Find the hiring manager](https://warmada.com/job/td-relationship-banker-i-levick-bilingual-spanish-preferred-ec273442-9cf4-4746-992f-08995558b4e6?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Relationship Banker I/Northern Liberties | Philadelphia, Pennsylvania | Dec 22 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Philadelphia-Pennsylvania/Relationship-Banker-I-Northern-Liberties_R_1525924) · [Find the hiring manager](https://warmada.com/job/td-relationship-banker-i-northern-liberties-1ee20808-fd86-4683-88ed-cfa35f63253a?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Natera](https://warmada.com/companies/natera?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Clinical Oncology Specialist | Philadelphia, PA | Dec 16 | [Apply](https://job-boards.greenhouse.io/natera/jobs/6294390004) · [Find the hiring manager](https://warmada.com/job/natera-clinical-oncology-specialist-0b1eecfe-42a5-4a52-a364-81055f867ee0?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [DoorDash](https://warmada.com/companies/doordash?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Manager, Local Markets Growth | Boston, MA; New York, NY; Philadelphia, PA; Washington, DC | Dec 11 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8476738) · [Find the hiring manager](https://warmada.com/job/doordash-manager-local-markets-growth-259c889e-a288-4907-832a-5c533a944f6e?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
