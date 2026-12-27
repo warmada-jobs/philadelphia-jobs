@@ -1,10 +1,10 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 36 roles at 23 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-26.
+Open roles in Philadelphia: 37 roles at 23 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-27.
 
-All 36 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 37 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (13)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -68,10 +68,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | MES Consultant \| Siemens Opcenter Execution Pharma | Philadelphia, 2001 Market St, Corp | Dec 18 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/MES-Consultant---Siemens-Opcenter-Execution-Pharma_R00381827) · [Find the hiring manager](https://warmada.com/job/accenture-mes-consultant-siemens-opcenter-execution-pharma-e0a9843d-3675-4de3-84e0-ab2c18794d8f?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
-## Other (13)
+## Other (14)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Accenture](https://warmada.com/companies/accenture?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | DevSecOps Application Security Consultant | Philadelphia, 2001 Market St, Corp | Dec 25 | [Apply](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Philadelphia-2001-Market-St-Corp/DevSecOps-Application-Security-Consultant_R00381285) · [Find the hiring manager](https://warmada.com/job/accenture-devsecops-application-security-consultant-7be2900b-4850-4135-8c9a-d8871cb7eb50?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Brodie Rec League](https://warmada.com/companies/brodie-rec-league?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | General Manager (Philadelphia) | Philadelphia, Pennsylvania, United States | Dec 23 | [Apply](https://jobs.ashbyhq.com/Brodie%20Rec%20League/51ff8bd5-a30b-4f6b-823b-9b99ec588c9a) · [Find the hiring manager](https://warmada.com/job/brodie-rec-league-general-manager-philadelphia-753931e3-1773-495b-a38f-923a1beb21af?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [Nabi](https://warmada.com/companies/nabi?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Territory Manager - Philadelphia, PA | Philadelphia, PA | Dec 23 | [Apply](https://jobs.ashbyhq.com/nabihealth/accabbbb-c95f-4c9a-9887-cc0bef1cf4b8) · [Find the hiring manager](https://warmada.com/job/nabi-territory-manager-philadelphia-pa-c8c87c01-07a5-44c9-bac8-bcf629dd1185?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | [TD](https://warmada.com/companies/td?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Assistant Store Manager/Whitman | Philadelphia, Pennsylvania | Dec 23 | [Apply](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Philadelphia-Pennsylvania/Assistant-Store-Manager-Whitman_R_1527893) · [Find the hiring manager](https://warmada.com/job/td-assistant-store-manager-whitman-72d677ce-6d64-407b-90a3-dd5fd8fbcb52?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
