@@ -1,10 +1,10 @@
 # Philadelphia Jobs
 
-Open roles in Philadelphia: 37 roles at 23 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-27.
+Open roles in Philadelphia: 36 roles at 23 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=philadelphia).** Last updated 2026-12-28.
 
-All 37 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
+All 36 are listed below. Browse the newest on [warmada.com/jobs/philadelphia](https://warmada.com/jobs/philadelphia?utm_source=github&utm_medium=list&utm_campaign=philadelphia).
 
-**By role:** Software Engineering (1) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Finance (1) · Consulting (1) · Other (14)
+**By role:** Software Engineering (1) · Marketing (1) · Sales (15) · Customer Success (1) · Operations (3) · Consulting (1) · Other (14)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when its posting names Philadelphia. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -53,14 +53,8 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Inizio Evoke | Regulatory Operations Coordinator | Chicago, Illinois; Philadelphia, Pennsylvania | Dec 18 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8474196?gh_jid=8474196) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-regulatory-operations-coordinator-b37a3f99-819a-4cea-867c-21c90fc6a825?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-| [Poshmark](https://warmada.com/companies/poshmark?utm_source=github&utm_medium=list&utm_campaign=philadelphia) | Consignment Outbound Operations | Philadelphia, Pennsylvania, United States | Dec 17 | [Apply](https://jobs.ashbyhq.com/poshmark/d0574155-57c1-4d64-8ee3-12ced46cdec3) · [Find the hiring manager](https://warmada.com/job/poshmark-consignment-outbound-operations-886feec8-c82e-4936-895a-edfcf4fd6185?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
+| Poshmark | Consignment Outbound Operations | Philadelphia, Pennsylvania, United States | Dec 17 | [Apply](https://jobs.ashbyhq.com/poshmark/d0574155-57c1-4d64-8ee3-12ced46cdec3) · [Find the hiring manager](https://warmada.com/job/poshmark-consignment-outbound-operations-886feec8-c82e-4936-895a-edfcf4fd6185?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 | HealthVerity | Lead, AI Operations | Philadelphia, Pennsylvania, United States | Dec 17 | [Apply](https://healthverity.com/careers/jobs/?gh_jid=5513737008) · [Find the hiring manager](https://warmada.com/job/healthverity-lead-ai-operations-32e60cbe-e523-4877-8a6a-ba39ac316929?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
-
-## Finance (1)
-
-| Company | Role | Location | Posted | Links |
-| --- | --- | --- | --- | --- |
-| Inizio Evoke | Financial Planning and Analysis Manager | Boston, Massachusetts; Chicago, Illinois; New York, New York; Philadelphia, Pennsylvania | Dec 14 | [Apply](https://www.inizioevoke.com/vacancy/inizioevoke/8485022?gh_jid=8485022) · [Find the hiring manager](https://warmada.com/job/inizio-evoke-financial-planning-and-analysis-manager-4616e4df-a7e8-4e1d-a617-d41b8979a6dd?utm_source=github&utm_medium=list&utm_campaign=philadelphia) |
 
 ## Consulting (1)
 
